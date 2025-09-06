@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Cabeçalho */
+header {
+  background-color: #333;
+  color: white;
+  padding: 20px 0;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.menu a:hover {
+  color: #00aced;
+}
+
+/* Conteúdo principal */
+main {
+  padding: 40px 0;
+}
+
+.card-topic {
+  background-color: white;
+  padding: 35px;
+  flex: 1;
+  min-width: 500px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  transition: transform 0.3s;
+  display: flex;
+  flex-direction: column;
+
+  /* Adicionado para posicionar no canto superior direito */
+  position: absolute; /* ou use 'fixed' se quiser que fique fixo na tela */
+  top: 180px; /* Distância do topo */
+  right: 200px; /* Distância da direita */
+}
+
+.card-topic:hover {
+  transform: translateY(-10px);
+}
+
+.card-topic h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.card-tools {
+  background-color: white;
+  padding: 35px;
+  flex: 1;
+  min-width: 400px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  transition: transform 0.3s;
+  display: flex;
+  flex-direction: column;
+
+  /* Adicionado para posicionar no canto superior direito */
+  position: absolute; /* ou use 'fixed' se quiser que fique fixo na tela */
+  top: 360px; /* Distância do topo */
+  right: 60px; /* Distância da direita */
+}
+
+.card-tools:hover {
+  transform: translateY(-10px);
+}
+
+.card-tools h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+footer {
+  background-color: #222;
+  color: white;
+  padding: 20px 0;
+  margin-top: 40px;
+  bottom: 0;
+  position: fixed;
+  width: 100%;
+  text-align: center;
+}
+
+.footer-content p {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  font-size: 14px;
+}
+
+
+h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.video {
+  position: relative;
+  padding-bottom: 70%; 
+  height: 0;
+  overflow: hidden;
+  margin-bottom: 30px;
+  margin: 50;
+  border-radius: 8px; 
+}
+
+.video iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 50%;
+}
